@@ -8,7 +8,7 @@ This is the official repo for the MHacks Android app. MHacks is a 36 hour hackat
 * [Building](Building)
 * [Kotlin](Kotlin)
 * [Retrofit](Retrofit)
-* [Code Style](Code Style)
+* [Code Style](CodeStyle)
 * [Theming](Theming)
 * [Screenshots](Screenshots)
  
